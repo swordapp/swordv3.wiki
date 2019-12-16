@@ -1,7 +1,7 @@
 | Operation | Client | Server | Test |
 | --------- | ------ | ------ | ---- |
-| 1. Retrieve the Service Document | yes | | |
-| 2.1. Creating Objects with only Metadata | yes | | |
+| 1. Retrieve the Service Document | yes | partial (actions all "yes") | |
+| 2.1. Creating Objects with only Metadata | yes | yes | |
 | 2.2. Creating Objects with only By-Reference Files | later | later | later |
 | 2.3. Creating Objects with both Metadata and By-Reference Files | later | later | later |
 | 2.4. Creating Objects with Binary Files | yes | yes | |
