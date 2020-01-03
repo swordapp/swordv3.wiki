@@ -9,7 +9,7 @@
 | 2.6. Creating Objects with Segmented File Upload | later | later | later |
 | 3.1. Retrieving an Object's Status | yes | | |
 | 3.2. Retrieving the Metadata from an Object | yes | | |
-| 3.3. Retrieving a Binary File from an Object | | | |
+| 3.3. Retrieving a Binary File from an Object | yes | | |
 | 3.4. Retrieving a Packaged Content representation of an Object | later | later | later |
 | 4.1. Appending Metadata to an Object | | | |
 | 4.2. Appending By-Reference Files to an Object | later | later | later |
