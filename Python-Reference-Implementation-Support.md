@@ -7,7 +7,7 @@
 | 2.4. Creating Objects with Binary Files | yes | yes | |
 | 2.5. Creating Objects with Packaged Content | yes | yes (binary, zip; no bagit) | |
 | 2.6. Creating Objects with Segmented File Upload | later | later | later |
-| 3.1. Retrieving an Object's Status | | | |
+| 3.1. Retrieving an Object's Status | yes | | |
 | 3.2. Retrieving the Metadata from an Object | | | |
 | 3.3. Retrieving a Binary File from an Object | | | |
 | 3.4. Retrieving a Packaged Content representation of an Object | later | later | later |
