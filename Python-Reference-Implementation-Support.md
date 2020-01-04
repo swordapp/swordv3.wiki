@@ -11,7 +11,7 @@
 | 3.2. Retrieving the Metadata from an Object | yes | | |
 | 3.3. Retrieving a Binary File from an Object | yes | | |
 | 3.4. Retrieving a Packaged Content representation of an Object | later | later | later |
-| 4.1. Appending Metadata to an Object | | | |
+| 4.1. Appending Metadata to an Object | yes | | |
 | 4.2. Appending By-Reference Files to an Object | later | later | later |
 | 4.3. Appending Metadata and By-Reference Files to an Object | later | later | later |
 | 4.4. Appending a single Binary File to an Object | | | |
