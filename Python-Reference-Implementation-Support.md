@@ -35,7 +35,7 @@
 | 6.1. Deleting an Object's Metadata | yes | yes | |
 | 6.2. Deleting a single Binary File from an Object | yes | in progress (invenio perms) | |
 | 6.3. Deleting all the Files from an Object | yes | | |
-| 6.4. Deleting the entire Object | | | |
+| 6.4. Deleting the entire Object | yes | | |
 | 7.1. Initialise a Segmented File Upload | later | later | later |
 | 7.2. Upload a File Segment | later | later | later |
 | 7.3. Abort a Segmented File Upload | later | later | later |
