@@ -11,10 +11,10 @@
 | 3.2. Retrieving the Metadata from an Object | yes | yes | ready |
 | 3.3. Retrieving a Binary File from an Object | yes | in progress (invenio perms) | ready |
 | 3.4. Retrieving a Packaged Content representation of an Object | later | later | later |
-| 4.1. Appending Metadata to an Object | yes | | |
+| 4.1. Appending Metadata to an Object | yes | | ready |
 | 4.2. Appending By-Reference Files to an Object | later | later | later |
 | 4.3. Appending Metadata and By-Reference Files to an Object | later | later | later |
-| 4.4. Appending a single Binary File to an Object | yes | yes | |
+| 4.4. Appending a single Binary File to an Object | yes | yes | ready |
 | 4.5. Appending Packaged Content to an Object | yes | yes | |
 | 4.6. Append of Binary Files to an Object via Segmented File Upload | later | later | later |
 | 4.7. Append of Packaged Content to an Object via Segmented File Upload | later | later | later |
