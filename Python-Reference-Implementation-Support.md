@@ -5,7 +5,7 @@
 | 2.2. Creating Objects with only By-Reference Files | later | later | later |
 | 2.3. Creating Objects with both Metadata and By-Reference Files | later | later | later |
 | 2.4. Creating Objects with Binary Files | yes | yes | ready |
-| 2.5. Creating Objects with Packaged Content | yes | yes | |
+| 2.5. Creating Objects with Packaged Content | yes | yes | ready |
 | 2.6. Creating Objects with Segmented File Upload | later | later | later |
 | 3.1. Retrieving an Object's Status | yes | partial (actions all "yes") | ready |
 | 3.2. Retrieving the Metadata from an Object | yes | yes | ready |
