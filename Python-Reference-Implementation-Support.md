@@ -15,7 +15,7 @@
 | 4.2. Appending By-Reference Files to an Object | later | later | later |
 | 4.3. Appending Metadata and By-Reference Files to an Object | later | later | later |
 | 4.4. Appending a single Binary File to an Object | yes | yes | ready |
-| 4.5. Appending Packaged Content to an Object | yes | yes | |
+| 4.5. Appending Packaged Content to an Object | yes | yes | ready |
 | 4.6. Append of Binary Files to an Object via Segmented File Upload | later | later | later |
 | 4.7. Append of Packaged Content to an Object via Segmented File Upload | later | later | later |
 | 5.1. Replacing the Metadata of an Object | yes | yes | |
