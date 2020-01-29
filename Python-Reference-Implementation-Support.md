@@ -7,7 +7,7 @@
 | 2.4. Creating Objects with Binary Files | yes | yes | ready |
 | 2.5. Creating Objects with Packaged Content | yes | yes | ready |
 | 2.6. Creating Objects with Segmented File Upload | later | later | later |
-| 3.1. Retrieving an Object's Status | yes | partial (actions all "yes") | ready |
+| 3.1. Retrieving an Object's Status | yes | yes | ready |
 | 3.2. Retrieving the Metadata from an Object | yes | yes | ready |
 | 3.3. Retrieving a Binary File from an Object | yes | in progress (invenio perms) | ready |
 | 3.4. Retrieving a Packaged Content representation of an Object | later | later | later |
