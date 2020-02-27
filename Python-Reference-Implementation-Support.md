@@ -3,7 +3,7 @@
 | 1. Retrieve the Service Document | yes | yes | yes |
 | 2.1. Creating Objects with only Metadata | yes | yes | yes |
 | 2.2. Creating Objects with only By-Reference Files | yes | | ready |
-| 2.3. Creating Objects with both Metadata and By-Reference Files | | | |
+| 2.3. Creating Objects with both Metadata and By-Reference Files | yes | | ready |
 | 2.4. Creating Objects with Binary Files | yes | yes | yes |
 | 2.5. Creating Objects with Packaged Content | yes | yes | yes |
 | 2.6. Creating Objects with Segmented File Upload | | | |
