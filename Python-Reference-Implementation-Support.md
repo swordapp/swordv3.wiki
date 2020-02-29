@@ -6,7 +6,7 @@
 | 2.3. Creating Objects with both Metadata and By-Reference Files | yes | | ready |
 | 2.4. Creating Objects with Binary Files | yes | yes | yes |
 | 2.5. Creating Objects with Packaged Content | yes | yes | yes |
-| 2.6. Creating Objects with Segmented File Upload | | | |
+| 2.6. Creating Objects with Segmented File Upload | yes | | ready |
 | 3.1. Retrieving an Object's Status | yes | yes | yes |
 | 3.2. Retrieving the Metadata from an Object | yes | yes | yes |
 | 3.3. Retrieving a Binary File from an Object | yes | in progress (invenio perms) | yes |
