@@ -36,8 +36,8 @@
 | 6.2. Deleting a single Binary File from an Object | yes | in progress (invenio perms) | yes |
 | 6.3. Deleting all the Files from an Object | yes | yes | yes |
 | 6.4. Deleting the entire Object | yes | yes | yes |
-| 7.1. Initialise a Segmented File Upload | | | |
-| 7.2. Upload a File Segment | | | |
-| 7.3. Abort a Segmented File Upload | | | |
-| 7.4. Retrieve information about a Segmented File Upload | | | |
+| 7.1. Initialise a Segmented File Upload | yes | | ready |
+| 7.2. Upload a File Segment | yes | | ready |
+| 7.3. Abort a Segmented File Upload | yes | | ready |
+| 7.4. Retrieve information about a Segmented File Upload | yes | | ready |
 | 8. Completing Previously In-Progress Deposits | X | X | X |
