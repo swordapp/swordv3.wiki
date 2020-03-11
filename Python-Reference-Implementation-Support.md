@@ -16,8 +16,8 @@
 | 4.3. Appending Metadata and By-Reference Files to an Object | yes | | ready |
 | 4.4. Appending a single Binary File to an Object | yes | yes | yes |
 | 4.5. Appending Packaged Content to an Object | yes | yes | yes |
-| 4.6. Append of Binary Files to an Object via Segmented File Upload | | | |
-| 4.7. Append of Packaged Content to an Object via Segmented File Upload | | | |
+| 4.6. Append of Binary Files to an Object via Segmented File Upload | yes | | ready |
+| 4.7. Append of Packaged Content to an Object via Segmented File Upload | yes | | ready |
 | 5.1. Replacing the Metadata of an Object | yes | yes | yes |
 | 5.2. Replacing a single File in an Object | yes | in progress (invenio perms) | yes |
 | 5.3. Replacing a single File in an Object with a By-Reference File | | | |
