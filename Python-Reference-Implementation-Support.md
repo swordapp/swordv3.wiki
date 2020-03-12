@@ -22,7 +22,7 @@
 | 5.2. Replacing a single File in an Object | yes | in progress (invenio perms) | yes |
 | 5.3. Replacing a single File in an Object with a By-Reference File | yes | | ready |
 | 5.4. Replacing a single File in an Object with a Segmented Upload | yes | | ready |
-| 5.5. Replacing the FileSet of an Object with By-Reference Files | | | |
+| 5.5. Replacing the FileSet of an Object with By-Reference Files | yes | | ready |
 | 5.6. Replacing the FileSet of an Object with a single Binary File | yes | yes | yes |
 | 5.7. Replacing the FileSet of an Object with a single Binary File via Segmented File Upload | | | |
 | 5.8. Replacing an Object with Metadata only | yes | yes | yes |
