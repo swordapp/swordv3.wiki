@@ -30,8 +30,8 @@
 | 5.10. Replacing an Object with Metadata and By-Reference Files | yes | | ready |
 | 5.11. Replacing an Object with a single Binary File | yes | yes | yes |
 | 5.12. Replacing an Object with Packaged Content | yes | yes | yes |
-| 5.13. Replacing an Object with a single Binary File via Segmented File Upload | | | |
-| 5.14. Replacing an Object with Packaged Content via Segmented File Upload | | | |
+| 5.13. Replacing an Object with a single Binary File via Segmented File Upload | yes | | ready |
+| 5.14. Replacing an Object with Packaged Content via Segmented File Upload | yes | | ready |
 | 6.1. Deleting an Object's Metadata | yes | yes | yes |
 | 6.2. Deleting a single Binary File from an Object | yes | in progress (invenio perms) | yes |
 | 6.3. Deleting all the Files from an Object | yes | yes | yes |
