@@ -27,7 +27,7 @@
 | 5.7. Replacing the FileSet of an Object with a single Binary File via Segmented File Upload | yes | | ready |
 | 5.8. Replacing an Object with Metadata only | yes | yes | yes |
 | 5.9. Replacing an Object with By-Reference Files only | yes | | ready |
-| 5.10. Replacing an Object with Metadata and By-Reference Files | | | |
+| 5.10. Replacing an Object with Metadata and By-Reference Files | yes | | ready |
 | 5.11. Replacing an Object with a single Binary File | yes | yes | yes |
 | 5.12. Replacing an Object with Packaged Content | yes | yes | yes |
 | 5.13. Replacing an Object with a single Binary File via Segmented File Upload | | | |
