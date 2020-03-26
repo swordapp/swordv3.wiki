@@ -1,3 +1,8 @@
+Key:
+* yes - this feature is written and tested
+* ready - this test is written but test is not yet signed off
+* X - this feature is out-of-scope for the current project
+
 | Operation | Client | Server | Test |
 | --------- | ------ | ------ | ---- |
 | 1. Retrieve the Service Document | yes | yes | yes |
