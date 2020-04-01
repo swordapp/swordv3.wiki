@@ -11,7 +11,7 @@ Key:
 | 2.3. Creating Objects with both Metadata and By-Reference Files | yes | yes | ready |
 | 2.4. Creating Objects with Binary Files | yes | yes | yes |
 | 2.5. Creating Objects with Packaged Content | yes | yes | yes |
-| 2.6. Creating Objects with Segmented File Upload | yes | in progress | ready |
+| 2.6. Creating Objects with Segmented File Upload | yes |yes | ready |
 | 3.1. Retrieving an Object's Status | yes | yes | yes |
 | 3.2. Retrieving the Metadata from an Object | yes | yes | yes |
 | 3.3. Retrieving a Binary File from an Object | yes | in progress (invenio perms) | yes |
@@ -21,8 +21,8 @@ Key:
 | 4.3. Appending Metadata and By-Reference Files to an Object | yes | yes | ready |
 | 4.4. Appending a single Binary File to an Object | yes | yes | yes |
 | 4.5. Appending Packaged Content to an Object | yes | yes | yes |
-| 4.6. Append of Binary Files to an Object via Segmented File Upload | yes | in progress | ready |
-| 4.7. Append of Packaged Content to an Object via Segmented File Upload | yes | in progress | ready |
+| 4.6. Append of Binary Files to an Object via Segmented File Upload | yes | yes | ready |
+| 4.7. Append of Packaged Content to an Object via Segmented File Upload | yes | yes | ready |
 | 5.1. Replacing the Metadata of an Object | yes | yes | yes |
 | 5.2. Replacing a single File in an Object | yes | in progress (invenio perms) | yes |
 | 5.3. Replacing a single File in an Object with a By-Reference File | yes | ? | ready |
@@ -31,7 +31,7 @@ Key:
 | 5.6. Replacing the FileSet of an Object with a single Binary File | yes | yes | yes |
 | 5.7. Replacing the FileSet of an Object with a single Binary File via Segmented File Upload | yes | in progress | ready |
 | 5.8. Replacing an Object with Metadata only | yes | yes | yes |
-| 5.9. Replacing an Object with By-Reference Files only | yes | | ready |
+| 5.9. Replacing an Object with By-Reference Files only | yes | yes | ready |
 | 5.10. Replacing an Object with Metadata and By-Reference Files | yes | | ready |
 | 5.11. Replacing an Object with a single Binary File | yes | yes | yes |
 | 5.12. Replacing an Object with Packaged Content | yes | yes | yes |
