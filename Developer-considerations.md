@@ -1,0 +1,1 @@
+Here are some things to consider in designing a SWORDv3-compliant implementation.
