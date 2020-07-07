@@ -29,3 +29,8 @@ The specification encodes document semantics through JSON-LD. This has some impl
 * You should use a JSON-LD parser when processing JSON-LD document submissions, including in SWORD metadata
 * Your JSON-LD parser will attempt to dereference the `@context` attribute to discover namespace prefix definitions. You should ensure that this cannot be exploited by clients to perform DoS attacks or access your internal network. You should handle parse errors caused by the referenced context being unresolvable
 * Any extensions should use a non-default namespace
+
+
+# Alternative metadata formats
+
+Although the SWORD Metadata Format support is mandated, that doesn't stop you supporting other metadata formats for your client and server applications. If you do this, you should consider how multiple formats interplay.
