@@ -8,7 +8,9 @@ Deposits are considered complete as soon as they are updated without an `In-Prog
 
 ## Dereferencing and unpacking during an in-progress deposit
 
-It's probably best to avoid dereferencing or unpacking any files until the deposit is marked complete, to avoid race conditions with subsequent dereferencing, unpacking or deletion actions.
+You should consider whether you want to defer dereferencing or unpacking any files until the deposit is marked complete.
+
+While not necessary, it could lead to a simpler implementation that doesn't need to consider race conditions with subsequent dereferencing, unpacking or deletion actions.
 
 Consider:
 
@@ -17,10 +19,13 @@ Consider:
 1. The two archives are unpacked asynchronously, with the second `README.txt` unpacked first
 1. Before the first archive has finished being unpacked, the user deletes the original archive file
 
-In this case, do we 
+The correct behaviour would be to record which archive provided each version of `README.md` and store them all, and then ignore or remove any versions from deleted archives.
 
-- delete all files with names that would have been unpacked
-- note that `README.txt` came from an archive that was uploaded later, and leave it in place
-- leave all the unpacked files in place
 
-As the resulting behaviour might not be obvious to the user, an implementation might wish to unpack at the end.
+## The specification is built on JSON-LD
+
+The specification encodes document semantics through JSON-LD. This has some implications:
+
+* You should use a JSON-LD parser when processing JSON-LD document submissions, including in SWORD metadata
+* Your JSON-LD parser will attempt to dereference the `@context` attribute to discover namespace prefix definitions. You should ensure that this cannot be exploited by clients to perform DoS attacks or access your internal network. You should handle parse errors caused by the referenced context being unresolvable
+* Any extensions should use a non-default namespace
