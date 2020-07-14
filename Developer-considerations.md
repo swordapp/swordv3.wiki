@@ -33,4 +33,8 @@ The specification encodes document semantics through JSON-LD. This has some impl
 
 # Alternative metadata formats
 
-Although the SWORD Metadata Format support is mandated, that doesn't stop you supporting other metadata formats for your client and server applications. If you do this, you should consider how multiple formats interplay.
+Although the SWORD Metadata Format support is mandated, that doesn't stop you supporting other metadata formats for your client and server applications. If you do this, you should consider how multiple formats interplay when creating the canonical version of your deposited record.
+
+As SWORD is a deposit protocol, you do not need to reconcile between metadata formats from the perspective of the SWORD client.
+
+See #1 for the issue tracking this consideration.
